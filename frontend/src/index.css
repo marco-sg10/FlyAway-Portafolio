@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --fly-navy: #07263d;
+  --fly-sky: #0f7aa8;
+  --fly-teal: #14b8a6;
+  --fly-mist: #eef7fb;
+  --fly-sunset: #f59e0b;
+  --fly-ink: #0f172a;
+  --fly-muted: #64748b;
+
+  --sans: "DM Sans", system-ui, sans-serif;
+  --display: "Syne", "DM Sans", system-ui, sans-serif;
+
+  color: var(--fly-ink);
+  background: var(--fly-mist);
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100svh;
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.12), transparent 28%),
+    radial-gradient(circle at top right, rgba(15, 122, 168, 0.14), transparent 30%),
+    var(--fly-mist);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(20, 184, 166, 0.25);
+}
